@@ -36,6 +36,7 @@ College, Alandi, Pune
 | [IMDB Movies Analysis](https://github.com/yashpawar-ds/imdb-movies-analysis) | EDA on IMDB Top 1000 Movies dataset | Python, Pandas, Matplotlib | - |
 | [Cafe Sales Analysis](https://github.com/yashpawar-ds/cafe-sales-analysis) | Data cleaning and EDA on messy cafe sales dataset | Python, Pandas, Matplotlib | [Notebook](https://www.kaggle.com/code/yashpawar7053/cafe-sales-dirty-data-cleaning-and-eda) |
 | [Global Semiconductor Supply Chain](https://github.com/yashpawar-ds/global-semiconductor-supply-chain-analysis) | Analysis of chip trade, sanctions & AI investment, with a Power BI dashboard | Python, Pandas, Matplotlib, Power BI | [Notebook](https://www.kaggle.com/code/yashpawar7053/global-ai-hardware-supply-chain-sanctions-invest) |
+| [Olist-Customer-Retention](https://github.com/yashpawar-ds/Olist-Customer-Retention-Analysis) | End-to-end data analytics project investigating customer retention, delivery performance, customer satisfaction, and financial impact to identify actionable business improvement opportunities. | Python, Pandas, MySQL, Microsoft Excel, Power BI | [Notebook](https://www.kaggle.com/code/yashpawar7053/olist-e-commerce-customer-retention-delivery-a) |
 
 
 ## Connect with me
